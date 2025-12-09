@@ -1,0 +1,5 @@
+Halo semua
+Saya adalah mahasiswa TI
+Ini adalah contoh dari penerapan RDD
+
+Spark is powerful
